@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bestell App</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <img class="topbar-logo-left" src="./assets/logo 01.png" alt="BestellApp Logo" />
+      <img class="topbar-logo-right" src="./assets/logo 02.png" alt="BestellApp Icon" />
+    </div>
+  </header>
+
+  <section class="hero">
+    <img class="hero-image" src="./assets/hero.png" alt="Hero Bild" />
+
+    <div class="hero-logo-wrap">
+      <img class="hero-logo" src="./assets/burger.png" alt="Burger Logo" />
+    </div>
+  </section>
+
+  <section class="restaurant-section">
+    <div class="container restaurant-box">
+      <div class="restaurant-headline">
+        <h1><span>Burger</span>House</h1>
+        <img class="rating-image" src="./assets/Bewertung.png" alt="Bewertung" />
+      </div>
+
+      <p class="restaurant-desc">
+        The best of Burgers, Pizza, and Greens, all in one great place.
+      </p>
+    </div>
+  </section>
+
+  <main class="container page-layout">
+    <section class="content-area">
+      <div id="menuSections"></div>
+    </section>
+
+    <aside class="basket-sidebar">
+      <div class="basket-card">
+        <h2>Your Basket</h2>
+
+        <div id="basketItems" class="basket-items"></div>
+
+        <div class="basket-summary">
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotalPrice">0,00 €</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Delivery fee</span>
+            <span id="deliveryPrice">4,99 €</span>
+          </div>
+
+          <div class="summary-row total-row">
+            <span>Total</span>
+            <span id="totalPrice">4,99 €</span>
+          </div>
+        </div>
+
+        <button id="orderBtn" class="order-btn">Buy now</button>
+
+        <p id="orderMessage" class="order-message hidden">
+          Deine Testbestellung wurde erfolgreich aufgenommen.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <button id="mobileBasketBtn" class="mobile-basket-btn">
+    Warenkorb (<span id="mobileBasketCount">0</span>)
+  </button>
+
+  <div id="basketOverlay" class="basket-overlay hidden">
+    <div class="basket-modal">
+      <div class="basket-modal-head">
+        <h2>Warenkorb</h2>
+        <button id="closeBasketBtn" class="close-btn" aria-label="Schließen">✕</button>
+      </div>
+
+      <div id="mobileBasketItems" class="basket-items"></div>
+
+      <div class="basket-summary basket-summary-light">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="mobileSubtotalPrice">0,00 €</span>
+        </div>
+
+        <div class="summary-row">
+          <span>Delivery fee</span>
+          <span id="mobileDeliveryPrice">4,99 €</span>
+        </div>
+
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <span id="mobileTotalPrice">4,99 €</span>
+        </div>
+      </div>
+
+      <button id="mobileOrderBtn" class="order-btn">Buy now</button>
+
+      <p id="mobileOrderMessage" class="order-message success-text hidden">
+        Deine Testbestellung wurde erfolgreich aufgenommen.
+      </p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2025 BurgerHouse</span>
+      <a href="#">Imprint</a>
+      <a href="#">Cookie Preferences</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
